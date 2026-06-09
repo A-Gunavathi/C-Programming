@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+  int a=10,b=3;
+  printf("addition:%d\n",a+b);
+  printf("division:%d\n",a/b);
+  printf("modulus:%d\n",a%b);
+  return 0;
+}
+-------------------------------------------
+Output:addition:13
+division:3
+modulus:1
